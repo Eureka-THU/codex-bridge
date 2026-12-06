@@ -1,0 +1,25 @@
+{
+  "name": "agy-codex-bridge",
+  "version": "0.1.0",
+  "description": "Antigravity plugin and MCP/CLI bridge controlling OpenAI Codex/GPT via @agentclientprotocol/codex-acp.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "codex-bridge": "./dist/cli.mjs"
+  },
+  "scripts": {
+    "build": "esbuild src/mcp-server.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/mcp-server.mjs --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\" && esbuild src/cli.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/cli.mjs --banner:js=\"import { createRequire } from 'module'; const require = createRequire(import.meta.url);\"",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

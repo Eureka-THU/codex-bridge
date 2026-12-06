@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "codex_bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/mcp-server.mjs"
+      ],
+      "tools": {
+        "codex_run": {
+          "eager": true
+        },
+        "codex_wait": {
+          "eager": true
+        },
+        "codex_status": {
+          "eager": true
+        },
+        "codex_steer": {
+          "eager": true
+        },
+        "codex_cancel": {
+          "eager": true
+        },
+        "codex_sessions": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

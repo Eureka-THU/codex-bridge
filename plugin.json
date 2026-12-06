@@ -1,0 +1,12 @@
+{
+  "name": "codex-bridge",
+  "displayName": "Codex Bridge (ACP)",
+  "version": "0.1.0",
+  "description": "Control OpenAI Codex / GPT via ACP as a full-featured engineering, research, and asset subagent inside Antigravity while preserving Codex skills, plugins, MCP servers, memories, and sessions.",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "List my recent Codex sessions and resume the latest one to continue work",
+    "Design the UI and copy here, then delegate the backend & test implementation to Codex",
+    "Switch to GPT offload mode to save Gemini quota and let Codex research and build this"
+  ]
+}
